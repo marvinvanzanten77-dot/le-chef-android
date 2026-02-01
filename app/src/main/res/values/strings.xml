@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Le Chef</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">Wat gaan we vandaag koken?</string>
+    <string name="ingredients_label">Ingrediënten</string>
+    <string name="ingredients_hint">bijv. kip, tomaten, rijst…</string>
+    <string name="dietary_preferences">Dieetvoorkeuren</string>
+    <string name="health_options">Gezondheidsopties</string>
+    <string name="world_cuisines">Wereldkeukens</string>
+    <string name="taste_profile">Smaakprofiel</string>
+    <string name="meal_type">Type Maaltijd</string>
+    <string name="cooking_time">Kooktijd</string>
+    <string name="generate_recipes">Recepten Genereren</string>
+    
+    <!-- Dietary Options -->
+    <string name="vegetarian">Vegetarisch</string>
+    <string name="vegan">Veganistisch</string>
+    <string name="gluten_free">Glutenvrij</string>
+    <string name="dairy_free">Lactosevrij</string>
+    <string name="keto">Keto</string>
+    <string name="paleo">Paleo</string>
+    
+    <!-- Health Options -->
+    <string name="low_calorie">Laag Calorieën</string>
+    <string name="high_protein">Hoog Eiwit</string>
+    <string name="low_carb">Laag Koolhydraten</string>
+    <string name="high_fiber">Hoog Vezels</string>
+    
+    <!-- Cuisines -->
+    <string name="italian">Italiaans</string>
+    <string name="asian">Aziatisch</string>
+    <string name="mexican">Mexicaans</string>
+    <string name="mediterranean">Mediterraan</string>
+    <string name="french">Frans</string>
+    <string name="indian">Indiaas</string>
+    <string name="japanese">Japans</string>
+    <string name="middle_eastern">Midden-Oosters</string>
+    
+    <!-- Taste Profile -->
+    <string name="sweet">Zoet</string>
+    <string name="salty">Zout</string>
+    <string name="sour">Zuur</string>
+    <string name="bitter">Bitter</string>
+    <string name="umami">Umami</string>
+    <string name="spicy">Pittig</string>
+    
+    <!-- Meal Types -->
+    <string name="breakfast">Ontbijt</string>
+    <string name="lunch">Lunch</string>
+    <string name="dinner">Avondeten</string>
+    <string name="snack">Tussendoortje</string>
+    <string name="dessert">Dessert</string>
+    
+    <!-- Cooking Time -->
+    <string name="quick_15_min">Snel (15 min)</string>
+    <string name="medium_30_min">Gemiddeld (30 min)</string>
+    <string name="long_60_min">Lang (60+ min)</string>
+    
+    <!-- Recipe List -->
+    <string name="generated_recipes">Jouw Receptsuggesties</string>
+    <string name="select_recipe">Selecteer een recept voor details</string>
+    
+    <!-- Recipe Detail -->
+    <string name="preparation">Bereidingswijze</string>
+    <string name="shopping_list">Boodschappenlijst</string>
+    <string name="start_cooking">Start met Koken</string>
+    <string name="add_review">Review Toevoegen</string>
+    
+    <!-- Review Screen -->
+    <string name="rate_dish">Hoe was het gerecht?</string>
+    <string name="rating_label">Beoordeling</string>
+    <string name="review_notes">Notities (optioneel)</string>
+    <string name="review_hint">Deel je gedachten over dit gerecht…</string>
+    <string name="folder_label">Opslaan in Map</string>
+    <string name="folder_hint">bijv. Favorieten, Snelle Maaltijden…</string>
+    <string name="save_review">Review Opslaan</string>
+    
+    <!-- My Reviews -->
+    <string name="my_reviews">Mijn Reviews</string>
+    <string name="all_reviews">Alle Reviews</string>
+    <string name="no_reviews">Nog geen reviews</string>
+    <string name="no_reviews_description">Kook een recept en voeg je eerste review toe!</string>
+    
+    <!-- Common -->
+    <string name="loading">Laden…</string>
+    <string name="error">Fout</string>
+    <string name="retry">Opnieuw</string>
+    <string name="back">Terug</string>
+</resources>
